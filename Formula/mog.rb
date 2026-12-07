@@ -1,24 +1,24 @@
 class Mog < Formula
   desc "Markdown pager that draws headings and Mermaid diagrams as pictures"
   homepage "https://github.com/dmotylev/mog"
-  version "0.3.5"
+  version "0.3.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dmotylev/mog/releases/download/v0.3.5/mog-v0.3.5-aarch64-apple-darwin.tar.gz"
-      sha256 "589c8b040b20b1cf422e0dc35b470ba333f9d21df1adaff558381e842977e232"
+      url "https://github.com/dmotylev/mog/releases/download/v0.3.6/mog-v0.3.6-aarch64-apple-darwin.tar.gz"
+      sha256 "9fb3c23406ee33f25ef1d563c6524eec36fbfa3c3cd9397a150742945d1ba04f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dmotylev/mog/releases/download/v0.3.5/mog-v0.3.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4d10212e02c0f3bbc1b24ea762078793cabc7c2901311f20c28c4ea31973e276"
+      url "https://github.com/dmotylev/mog/releases/download/v0.3.6/mog-v0.3.6-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ef5fefc1ed6058ffdfcc7903051c3dee571e8a7817c2c45fa215f3471d825a5b"
     end
     on_intel do
-      url "https://github.com/dmotylev/mog/releases/download/v0.3.5/mog-v0.3.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5f44fecc63391de28ff2276fdce15a828ee9cbc7fc50f2d30871465715f3e1cd"
+      url "https://github.com/dmotylev/mog/releases/download/v0.3.6/mog-v0.3.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5b16960d6294789ff855fbb5bedba6836030aab84ee55488ad277577c7722746"
     end
   end
 
