@@ -1,5 +1,5 @@
 class Mog < Formula
-  desc "Markdown pager that draws headings and Mermaid diagrams as pictures"
+  desc "Markdown pager with picture headings and diagrams, for Rex panes and AI agents"
   homepage "https://github.com/dmotylev/mog"
   version "0.3.6"
   license "MIT"
