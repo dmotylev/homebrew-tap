@@ -1,5 +1,5 @@
 class Mog < Formula
-  desc "Markdown pager with picture headings and diagrams, for Rex panes and AI agents"
+  desc "Markdown pager with picture headings and diagrams; review AI agents' docs in Rex"
   homepage "https://github.com/dmotylev/mog"
   version "0.4.0"
   license "MIT"
