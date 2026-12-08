@@ -1,24 +1,24 @@
 class Mog < Formula
   desc "Markdown pager with picture headings and diagrams; review AI agents' docs in Rex"
   homepage "https://github.com/dmotylev/mog"
-  version "0.6.1"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dmotylev/mog/releases/download/v0.6.1/mog-v0.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "4430ed1d2a76374398c9c39a2c07ea0d92d7e4c6016f0620663db3e68b7b5f06"
+      url "https://github.com/dmotylev/mog/releases/download/v0.7.1/mog-v0.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "6b81ca8193987bc1133ab7b8acd5f0ce2a0c822ff879cddf33cb13caa3233fde"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dmotylev/mog/releases/download/v0.6.1/mog-v0.6.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cfe6af60b201a59f6e6fa874256583ae6c7375c8ffbd91aa6945f93d19c82397"
+      url "https://github.com/dmotylev/mog/releases/download/v0.7.1/mog-v0.7.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ab12e0c8092b4b89a9ba21e4c81a65688ef2738c91895d0b69fbfdd1a1917cc4"
     end
     on_intel do
-      url "https://github.com/dmotylev/mog/releases/download/v0.6.1/mog-v0.6.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dca63abad8cf89e36440ed4073bd5f6077428ec1c11d49ab7515e0bf298a92b8"
+      url "https://github.com/dmotylev/mog/releases/download/v0.7.1/mog-v0.7.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c9bb466e57e7873bca2d965fa71d3f0f8d003b7e96a48024c55e7d2a5582133e"
     end
   end
 
